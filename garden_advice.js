@@ -1,10 +1,14 @@
+// ASk the user for the season and plant type.
+// Convert both answers to lowercase so capitalisation does not affect the comparisons.
 let season = prompt("Is it summer or Winter?").toLowerCase();
 let plantType = prompt("Are you growing a flower or vegetable?").toLowerCase();
 
-// Variable to hold gardening advice
+// Creat an empty string to store the gardening advice.
+// Both seasonal and plant-specific advice will be added here.
 let advice = "";
 
-// Determine advice based on the season
+// Check the season entered by the user and add suitable advice. 
+// Display a default message if the season is not recognised.
 if (season === "summer") {
     advice += "Water your plants regularly and provide some shade.\n";
 } else if (season === "winter") {
@@ -13,7 +17,7 @@ if (season === "summer") {
     advice += "No advice for this season.\n";
 }
 
-// Determine advice based on the plant type
+// Check the plant type and append relevant advice using +=. This keeps seasonal advice already stored in the string.
 if (plantType === "flower") {
     advice += "Use fertiliser to encourage blooms.";
 } else if (plantType === "vegetable") {
@@ -22,11 +26,11 @@ if (plantType === "flower") {
     advice += "No advice for this type of plant.";
 }
 
-// Log the generated advice to the console
+// Display the combined gardening advice in the browser console. 
 console.log(advice);
 
 // TODO: Examples of possible features to add:
-// - Add detailed comments explaining each block of code.
+
 // - Refactor the code into functions for better readability and modularity.
 // - Store advice in an object for multiple plants and seasons.
 // - Suggest plants that thrive in the given season.
