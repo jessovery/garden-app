@@ -11,8 +11,10 @@ let advice = "";
 // Display a default message if the season is not recognised.
 if (season === "summer") {
     advice += "Water your plants regularly and provide some shade.\n";
+    advice += "Try growing sunflowers, tomatoes, or peppers in summer.\n";
 } else if (season === "winter") {
     advice += "Protect your plants from frost with covers.\n";
+    advice += "Try growing spinach, kale or carrots in winter.\n";
 } else {
     advice += "No advice for this season.\n";
 }
@@ -33,4 +35,3 @@ console.log(advice);
 
 // - Refactor the code into functions for better readability and modularity.
 // - Store advice in an object for multiple plants and seasons.
-// - Suggest plants that thrive in the given season.
